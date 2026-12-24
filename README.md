@@ -6,6 +6,8 @@
   Laravel enthusiast | Crafting clean & efficient code | Let's build together!
 </p>
 
+**[Jobaed Bhuiyan’s portfolio](https://jobaed.vercel.app/)** · [Featured projects](https://jobaed.vercel.app/#projects) · [Engineering blog](https://jobaed.vercel.app/blog/)
+
 ###
 
 <div align="center">
